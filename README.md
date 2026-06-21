@@ -13,7 +13,7 @@
 
 - 📄 Know about my experiences [https://drive.google.com/file/d/1XvDhjTKgWpXl6ahMLG8rrCbeDGxEAyJ3/view?usp=drive_link](https://drive.google.com/file/d/1XvDhjTKgWpXl6ahMLG8rrCbeDGxEAyJ3/view?usp=drive_link)
 
-- ⚡ Fun fact **I enjoy building real-world projects and continuously learning new technologies.**
+- ⚡**I enjoy building real-world projects and continuously learning new technologies.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
