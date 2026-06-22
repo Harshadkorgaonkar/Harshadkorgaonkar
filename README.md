@@ -5,7 +5,7 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/Harshadkorgaonkar](https://github.com/Harshadkorgaonkar)
 
-- 📝 I regularly write articles on [https://github.com/Harshadkorgaonkar](https://github.com/Harshadkorgaonkar)
+- 💼 Connect with me on LinkedIn: [https://www.linkedin.com/in/harshad-korgaonkar-798758366/](https://www.linkedin.com/in/harshad-korgaonkar-798758366/)
 
 - 💬 Ask me about **react , node and SQL**
 
